@@ -1,0 +1,2 @@
+# Predicting-Customer-Churn-in-a-Telecom-Dataset-Using-Logistic-Regression-and-Random-Forest
+This project predicts telecom customer churn using machine learning. Classification models, including Logistic Regression and Random Forest, identify customers likely to leave. The insights enable targeted retention strategies, such as discounts and loyalty offers, to reduce churn and improve profitability.
